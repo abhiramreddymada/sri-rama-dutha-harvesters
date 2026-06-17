@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard/login
+
+Sitemap: https://sri-rama-dutha-harvesters1.netlify.app/sitemap.xml

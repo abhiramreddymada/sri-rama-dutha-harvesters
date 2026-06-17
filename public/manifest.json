@@ -1,0 +1,21 @@
+{
+  "name": "Sri Rama Dutha Harvesters",
+  "short_name": "SR Harvesters",
+  "description": "Book paddy harvesters online in Telangana",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a6b3c",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
